@@ -1,0 +1,124 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background-image: url(Assests/sss.PNG);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* Navigation */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 500px;
+  background:darkblue;
+  box-shadow: 0 4px 10px rgb(28, 28, 156);
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #f1e5e5;
+  font-weight: 500;
+}
+
+.logo {
+  color: #7c7a9c;
+  width: 30;
+  height: 60;
+}
+
+/* Hero */
+.hero {
+  height: 50vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background: linear-gradient(90deg,rgb(45, 45, 221),rgb(46, 46, 168));
+  color: white;
+}
+
+.hero span {
+  color: #d5d4ce;
+}
+
+.hero p {
+  margin: 15px 0;
+  font-size: 18px;
+}
+.hero img{
+    border-radius: 100px;
+    border: rgb(112, 112, 152);
+    box-shadow: 0 0 40px rgb(133, 133, 156);
+    object-fit: cover;
+}
+
+.btn {
+  padding: 12px 25px;
+  background: white;
+  color: #4f46e5;
+  text-decoration: none;
+  border-radius: 25px;
+  font-weight: bold;
+}
+
+/* Sections */
+.section {
+  padding: 70px 20px;
+  max-width: 900px;
+  margin: auto;
+  text-align: center;
+}
+
+.section h2 {
+  margin-bottom: 30px;
+  color: darkblue;
+}
+
+/* Skills */
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+}
+
+.card {
+  background:lightskyblue;
+  padding: 15px 30px;
+  border-radius: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Projects */
+.project-box {
+  background: rgb(243, 242, 242);
+  padding: 20px;
+  margin: 15px 0;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  
+}
+
+/* Footer */
+footer {
+  background: darkblue;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
